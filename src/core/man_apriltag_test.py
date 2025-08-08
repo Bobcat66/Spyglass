@@ -22,7 +22,6 @@
 
 import os
 import sys
-sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__),'../src/python/core')))
 import robotpy_apriltag as apriltag
 import numpy as np
 import ntcore

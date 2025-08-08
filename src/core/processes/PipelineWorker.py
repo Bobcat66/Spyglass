@@ -106,7 +106,7 @@ class PipelineWorker:
                 traceback.print_exc()
                 continue
             releaseGIL()
-            self._ntman.publishResult(time,res)
+            #self._ntman.publishResult(time,res)
             Annotator.drawPipelineName(res.frame,self.name)
             if res.frame is not None: self._videoOutput.putFrame(res.frame)
 
